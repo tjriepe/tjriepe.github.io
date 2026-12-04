@@ -1,9 +1,32 @@
 * {
     background: #202028;
+    color: #fff;
+    font-family: sans-serif;
     margin: 0;
     padding: 0;
 }
 
+div {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
 img {
-    margin: 0 auto;
+    height: 50vh;
+    border-radius: 12.5vw;
+    transition: all 500ms ease-in-out;
+}
+
+img:hover {
+    height: 90vh;
+    border-radius: 22.5vw;
+}
+
+h1 {
+    font-size: 5vh;
+    font-weight: 900;
 }
